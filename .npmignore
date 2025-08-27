@@ -1,0 +1,45 @@
+# Source files
+src/
+tsconfig.json
+tsup.config.ts
+
+# Development files
+.github/
+.vscode/
+.idea/
+
+# Test files
+**/*.test.ts
+**/*.spec.ts
+test/
+tests/
+coverage/
+
+# Config files
+eslint.config.js
+.prettierrc.json
+.prettierignore
+vitest.config.ts
+
+# Documentation
+README.md
+CHANGELOG.md
+LICENSE
+
+# Environment files
+.env*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+
+# Temporary files
+tmp/
+temp/

@@ -1,0 +1,70 @@
+{
+  "name": "fasten-health-js",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for the Fasten Health Connect API",
+  "keywords": [
+    "fasten",
+    "health",
+    "api",
+    "sdk",
+    "typescript",
+    "healthcare",
+    "ehr",
+    "fhir"
+  ],
+  "homepage": "https://github.com/fastenhealth/fasten-health-js#readme",
+  "bugs": {
+    "url": "https://github.com/fastenhealth/fasten-health-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fastenhealth/fasten-health-js.git"
+  },
+  "license": "MIT",
+  "author": "Fasten Health",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "clean": "rm -rf dist",
+    "dev": "tsup --watch",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint src --ext .ts,.tsx",
+    "lint:fix": "eslint src --ext .ts,.tsx --fix",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@typescript-eslint/eslint-plugin": "^8.20.0",
+    "@typescript-eslint/parser": "^8.20.0",
+    "eslint": "^9.18.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.4.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
